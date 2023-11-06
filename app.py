@@ -2,6 +2,8 @@ from flask import Flask
 from models import db
 from api import api, ProjectDetailView, ProjectCreateView
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 # Database configuration settings
 app.config.from_pyfile('config.py')
